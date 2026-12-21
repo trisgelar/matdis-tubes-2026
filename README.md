@@ -273,3 +273,16 @@ def test_audit_sota_algorithm():
 4. Analisis Performa & Trade-off (python -m scripts.run_benchmark)
    -> Mencatat runtime (ms) dan total steps untuk laporan/TA
 ```
+
+---
+
+## 🚀 Deploy Visualizer ke Vercel
+
+Repository ini men-deploy **Web GIS visualizer** sebagai situs statis; simulator dan algoritma Python tetap dijalankan secara lokal.
+
+1. Import repository ini di [Vercel](https://vercel.com/new).
+2. Gunakan root repository sebagai **Root Directory** dan **Other** sebagai Framework Preset.
+3. Biarkan Build Command kosong. Konfigurasi `vercel.json` mengalihkan `/` ke Web GIS di `visualizer/gis.html`, supaya URL stylesheet dan script relatif tetap benar.
+4. Deploy. Visualizer juga dapat dibuka melalui `/visualizer/index.html`.
+
+Konfigurasi mempertahankan file GeoJSON dan hasil max-flow yang digunakan visualizer, tanpa mengirim folder kode Python dan pengujian ke deployment.

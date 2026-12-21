@@ -1,0 +1,14 @@
+.venv
+.vscode
+algorithms
+cases
+config
+core
+docs
+scripts
+tests
+tracer
+*.md
+*.py
+*.txt
+*.yaml
